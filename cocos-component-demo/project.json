@@ -1,0 +1,13 @@
+{
+  "name": "cocos-component-demo",
+  "version": "1.0.0",
+  "description": "Cocos Creator组件化开发示例",
+  "main": "main.js",
+  "scripts": {
+    "start": "cocos run",
+    "build": "cocos build"
+  },
+  "dependencies": {
+    "cocos2d": "^3.8.0"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "cocos-component-demo",
+  "version": "1.0.0",
+  "description": "Cocos Creator组件化开发与数据驱动界面更新示例",
+  "main": "main.js",
+  "scripts": {
+    "start": "cocos run",
+    "build": "cocos build",
+    "dev": "cocos run --debug",
+    "clean": "rm -rf build lib"
+  },
+  "keywords": [
+    "cocos-creator",
+    "typescript",
+    "component",
+    "data-driven",
+    "ui"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "cc": "^3.8.0"
+  },
+  "devDependencies": {
+    "@types/node": "^18.0.0",
+    "typescript": "^4.9.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
